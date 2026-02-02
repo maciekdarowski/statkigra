@@ -1,0 +1,10 @@
+C:\Users\macie\Desktop\statkigra\statkigra\bin\Debug\statkigra.exe.config
+C:\Users\macie\Desktop\statkigra\statkigra\bin\Debug\statkigra.exe
+C:\Users\macie\Desktop\statkigra\statkigra\bin\Debug\statkigra.pdb
+C:\Users\macie\Desktop\statkigra\statkigra\obj\Debug\statkigra.csproj.AssemblyReference.cache
+C:\Users\macie\Desktop\statkigra\statkigra\obj\Debug\statkigra.Form1.resources
+C:\Users\macie\Desktop\statkigra\statkigra\obj\Debug\statkigra.Properties.Resources.resources
+C:\Users\macie\Desktop\statkigra\statkigra\obj\Debug\statkigra.csproj.GenerateResource.cache
+C:\Users\macie\Desktop\statkigra\statkigra\obj\Debug\statkigra.csproj.CoreCompileInputs.cache
+C:\Users\macie\Desktop\statkigra\statkigra\obj\Debug\statkigra.exe
+C:\Users\macie\Desktop\statkigra\statkigra\obj\Debug\statkigra.pdb
